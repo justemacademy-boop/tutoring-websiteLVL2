@@ -20,7 +20,7 @@ const packages = [
   { name: 'Trial Package', details: '1 hour', link: 'https://buy.stripe.com/dRmdR9bJ6dspag9dbTf3a08' },
   { name: 'Foundation Builder', details: '5 hours', link: 'https://buy.stripe.com/5kQ28rdRe9c90Fz7Rzf3a0e' },
   { name: 'Academic Achiever', details: '10 hours', link: 'https://buy.stripe.com/fZubJ19AYdspag99ZHf3a0f' },
-  { name: 'Excellence Program', details: '20 hours', link: 'https://buy.stripe.com/00w3cv9AYagd5ZT6Nvf3a0c' },
+  { name: 'Excellence Program', details: '20 hours', link: 'https://buy.stripe.com/cNiaEX9AYewtdsldbTf3a0h' },
   { name: "Scholar's Edge", details: '30 hours', link: 'https://buy.stripe.com/28EfZh14s9c9dslc7Pf3a0g' },
 ];
 

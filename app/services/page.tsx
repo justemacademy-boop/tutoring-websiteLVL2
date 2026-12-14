@@ -21,7 +21,7 @@ const packages = [
   { name: 'Foundation Builder', details: '5 hours', link: 'https://buy.stripe.com/5kQ28rdRe9c90Fz7Rzf3a0e' },
   { name: 'Academic Achiever', details: '10 hours', link: 'https://buy.stripe.com/fZubJ19AYdspag99ZHf3a0f' },
   { name: 'Excellence Program', details: '20 hours', link: 'https://buy.stripe.com/00w3cv9AYagd5ZT6Nvf3a0c' },
-  { name: "Scholar's Edge", details: '30 hours', link: 'https://buy.stripe.com/aFa28r9AYagd9c5c7Pf3a0d' },
+  { name: "Scholar's Edge", details: '30 hours', link: 'https://buy.stripe.com/28EfZh14s9c9dslc7Pf3a0g' },
 ];
 
 export default function ServicesPage() {

@@ -17,7 +17,7 @@ const subjects = [
 ];
 
 const packages = [
-  { name: 'Trial Package', details: '1 hour', link: 'https://buy.stripe.com/dRmdR9bJ6dspag9dbTf3a08' },
+  { name: 'Trial Package', details: '1 hour', link: 'https://buy.stripe.com/5kQbJ1eVicol0Fz4Fnf3a03' },
   { name: 'Foundation Builder', details: '5 hours', link: 'https://buy.stripe.com/5kQ28rdRe9c90Fz7Rzf3a0e' },
   { name: 'Academic Achiever', details: '10 hours', link: 'https://buy.stripe.com/fZubJ19AYdspag99ZHf3a0f' },
   { name: 'Excellence Program', details: '20 hours', link: 'https://buy.stripe.com/cNiaEX9AYewtdsldbTf3a0h' },
@@ -47,7 +47,7 @@ export default function ServicesPage() {
 
         <div className="packages-section">
           <h3>Packages</h3>
-          <p className="packages-intro">Starting at $60</p>
+          <p className="packages-intro">Starting at $25</p>
           <div className="packages-list">
             {packages.map((pkg, index) => (
               <div key={index} className="package-item">
